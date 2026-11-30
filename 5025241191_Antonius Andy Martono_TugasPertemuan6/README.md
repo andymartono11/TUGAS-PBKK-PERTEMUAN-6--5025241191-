@@ -87,4 +87,3 @@ Perintah pengujian tersedia di [DemoQueries.sql](./StudentRegistration/DemoQueri
 
 - Hands-On Lab 1 — Membangun Database Student Registration dengan SQL Server.
 - Hands-On Lab 2 — Membuat Aplikasi WPF + C# Terhubung SQL Server dengan ADO.NET.
-- [Repository referensi Student Registration](https://github.com/AzzuraeL/student_registration).
